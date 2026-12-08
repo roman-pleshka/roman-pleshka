@@ -3,7 +3,6 @@
 </p>
 <p align="center">
   <strong>Software Developer in Training at Hansgrohe</strong><br>
-  Full-stack web development · Developer tooling &amp; CI/CD
 </p>
 
 ## Languages
